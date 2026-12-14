@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="ru" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AFS MOTORS — мультибрендовый автосалон в Ташкенте</title>
+  <meta name="description" content="AFS MOTORS: Chevrolet, Cadillac, Mercedes-Benz, BMW, Lamborghini, Tesla, BYD, ZEEKR, Li Auto, Leapmotor, Deepal, Porsche. Конфигуратор, обзор 360°, звук двигателя, бронирование онлайн.">
+  <link rel="canonical" href="https://afsliquidity.github.io/afs-motors/">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AFS MOTORS">
+  <meta property="og:title" content="AFS MOTORS — мультибрендовый автосалон (учебный проект)">
+  <meta property="og:description" content="98 моделей: Chevrolet, Mercedes-Benz, BMW, Lamborghini, Tesla, BYD, ZEEKR, Li Auto, Leapmotor, Deepal, Porsche. Обзор 360°, звук двигателя, конфигуратор и онлайн-бронь.">
+  <meta property="og:url" content="https://afsliquidity.github.io/afs-motors/">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary">
+  <meta name="keywords" content="AFS MOTORS, автосалон, Ташкент, Chevrolet, Mercedes-Benz, BMW, Lamborghini, Tesla, BYD, ZEEKR, Li Auto, Leapmotor, Deepal, Porsche, конфигуратор, обзор 360">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff3b1f'/%3E%3Ctext x='32' y='42' font-size='26' font-family='Arial' font-weight='900' text-anchor='middle' fill='white'%3EAFS%3C/text%3E%3C/svg%3E">
+  <!-- Bootstrap 5 + иконки + шрифты -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Orbitron:wght@700;900&family=Russo+One&display=swap" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- ===================== ПРЕЛОАДЕР ===================== -->
+<div id="preloader">
+  <div class="pre-logo"><span>A</span><span>F</span><span>S</span><em>MOTORS</em></div>
+  <div class="pre-bar"><i></i></div>
+</div>
+
+<!-- ===================== НАВИГАЦИЯ ===================== -->
+<nav class="navbar navbar-expand-xl fixed-top glass-nav" id="mainNav">
+  <div class="container-fluid px-lg-4">
+    <a class="navbar-brand logo" href="#home" data-page="home"><span class="logo-mark">AFS</span><span class="logo-text">MOTORS</span></a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Меню">
+      <i class="bi bi-list fs-2"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="#home" data-page="home">Главная</a></li>
+        <li class="nav-item"><a class="nav-link" href="#catalog" data-page="catalog">Каталог</a></li>
+        <li class="nav-item"><a class="nav-link" href="#compare" data-page="compare">Сравнение <span class="nbadge d-none" id="cmpCount">0</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="#credit" data-page="credit">Кредит</a></li>
+        <li class="nav-item"><a class="nav-link" href="#testdrive" data-page="testdrive">Тест-драйв</a></li>
+        <li class="nav-item"><a class="nav-link" href="#tradein" data-page="tradein">Trade-in</a></li>
+        <li class="nav-item"><a class="nav-link" href="#service" data-page="service">Сервис</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about" data-page="about">О нас</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacts" data-page="contacts">Контакты</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-2 nav-tools">
+        <div class="cur-switch" role="group" aria-label="Валюта">
+          <button data-cur="USD">USD</button><button data-cur="UZS">UZS</button>
+        </div>
+        <a href="#catalog" class="tool-btn" data-page="catalog" data-favfilter="1" title="Избранное"><i class="bi bi-heart"></i><span class="nbadge d-none" id="favCount">0</span></a>
+        <a href="#orders" class="tool-btn" data-page="orders" title="Мои заказы"><i class="bi bi-receipt"></i><span class="nbadge d-none" id="ordCount">0</span></a>
+        <a href="#catalog" class="btn btn-accent btn-sm d-none d-xxl-inline-block" data-page="catalog">Подобрать авто</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main>
+<!-- ===================== ГЛАВНАЯ ===================== -->
+<section class="page" id="page-home">
+  <div class="hero">
+    <div class="hero-bg"><div class="grid-lines"></div><div class="glow g1"></div><div class="glow g2"></div><canvas id="particles"></canvas></div>
+    <div class="container position-relative">
+      <div class="row align-items-center hero-row">
+        <div class="col-lg-6 hero-text">
+          <span class="hero-badge"><i class="bi bi-stars"></i> Мультибрендовый автосалон · учебный проект</span>
+          <h1 class="hero-title">Драйв начинается<br>в <span class="grad-text">AFS MOTORS</span></h1>
+          <p class="hero-lead">Официальные продажи: <span id="typed" class="typed"></span><span class="caret">|</span></p>
+          <p class="text-secondary mb-4">Конфигуратор с обзором 360°, живой звук двигателя, онлайн-бронь за 2 минуты и ИИ-консультант 24/7.</p>
+          <div class="d-flex gap-3 flex-wrap">
+            <a href="#catalog" class="btn btn-accent btn-lg" data-page="catalog"><i class="bi bi-grid-3x3-gap"></i> Смотреть каталог</a>
+            <a href="#testdrive" class="btn btn-glass btn-lg" data-page="testdrive"><i class="bi bi-car-front"></i> Тест-драйв</a>
+          </div>
+          <div class="row hero-stats g-3 mt-4">
+            <div class="col-4"><b class="counter" data-to="98">0</b><span>моделей</span></div>
+            <div class="col-4"><b class="counter" data-to="11">0</b><span>брендов</span></div>
+            <div class="col-4"><b class="counter" data-to="12500" data-suffix="+">0</b><span>клиентов</span></div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="hero-car-wrap">
+            <div class="hero-ring"></div>
+            <div class="speed-lines"><i></i><i></i><i></i><i></i><i></i></div>
+            <div id="heroCar" class="hero-car"></div>
+            <div class="road"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-down"><i class="bi bi-mouse"></i></div>
+  </div>
+
+  <div class="marquee"><div class="marquee-track" id="brandMarquee"></div></div>
+
+  <div class="container py-5">
+    <div class="section-head reveal">
+      <span class="label-up">Бренды</span>
+      <h2>11 марок — <span class="grad-text" id="totalModels">98</span> моделей</h2>
+      <p class="text-secondary">Выберите марку, чтобы открыть её модели в каталоге.</p>
+    </div>
+    <div class="row g-3" id="brandGrid"></div>
+
+    <div class="section-head reveal mt-5 pt-4">
+      <span class="label-up">Шоурум</span>
+      <h2>Флагманы сезона</h2>
+    </div>
+    <div class="row g-4" id="featuredCars"></div>
+    <div class="text-center mt-4"><a href="#catalog" class="btn btn-glass btn-lg" data-page="catalog">Весь каталог <i class="bi bi-arrow-right"></i></a></div>
+
+    <!-- Акция -->
+    <div class="offer reveal mt-5">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <span class="label-up text-warning"><i class="bi bi-gift"></i> Специальное предложение</span>
+          <h2 id="offerTitle">Акция месяца AFS</h2>
+          <p class="mb-0">Зимний пакет или КАСКО в подарок при бронировании любого автомобиля, выгода до 5% при сдаче старого авто в Trade-in.</p>
+        </div>
+        <div class="col-lg-6">
+          <div class="countdown">
+            <div><b id="cdDays">00</b><span>дней</span></div>
+            <div><b id="cdHours">00</b><span>часов</span></div>
+            <div><b id="cdMins">00</b><span>минут</span></div>
+            <div><b id="cdSecs">00</b><span>секунд</span></div>
+          </div>
+          <a href="#catalog" class="btn btn-light mt-3" data-page="catalog">Выбрать автомобиль</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Преимущества -->
+    <div class="section-head reveal mt-5 pt-4">
+      <span class="label-up">Почему AFS</span>
+      <h2>Покупка без стресса</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3 reveal" style="--d:0ms"><div class="feature"><i class="bi bi-badge-3d"></i><h5>Обзор 360°</h5><p>Крутите 3D-модель, меняйте цвет кузова и включайте фары прямо в браузере.</p></div></div>
+      <div class="col-md-6 col-lg-3 reveal" style="--d:80ms"><div class="feature"><i class="bi bi-volume-up"></i><h5>Звук двигателя</h5><p>V8, V10, V12, «оппозитник» Porsche и электромоторы — услышьте до тест-драйва.</p></div></div>
+      <div class="col-md-6 col-lg-3 reveal" style="--d:160ms"><div class="feature"><i class="bi bi-shield-check"></i><h5>Гарантия 3 года</h5><p>Батарея электромобилей — 8 лет. Собственный сервисный центр.</p></div></div>
+      <div class="col-md-6 col-lg-3 reveal" style="--d:240ms"><div class="feature"><i class="bi bi-lightning-charge"></i><h5>Бронь за 2 минуты</h5><p>Онлайн-бронь с фиксацией цены на 72 часа. Данные сохраняются в файл.</p></div></div>
+    </div>
+
+    <!-- Отзывы -->
+    <div class="section-head reveal mt-5 pt-4">
+      <span class="label-up">Отзывы</span>
+      <h2>Что говорят клиенты</h2>
+    </div>
+    <div id="reviews" class="carousel slide reveal" data-bs-ride="carousel" data-bs-interval="5000">
+      <div class="carousel-inner">
+        <div class="carousel-item active"><div class="review"><div class="stars">★★★★★</div><p>«Выбирал между BMW X5 и Mercedes GLE — сравнение и конфигуратор на сайте очень помогли. Бронь оформил за пару минут, машину выдали через 2 дня.»</p><b>Азиз Р.</b><span>BMW X5 xDrive40i</span></div></div>
+        <div class="carousel-item"><div class="review"><div class="stars">★★★★★</div><p>«Взяли ZEEKR 001 в кредит. Менеджер всё объяснил, тест-драйв провели в удобное время. Отличный сервис!»</p><b>Мадина К.</b><span>ZEEKR 001</span></div></div>
+        <div class="carousel-item"><div class="review"><div class="stars">★★★★★</div><p>«Сдал старый Cobalt в Trade-in, доплатил и уехал на Tracker. Оценка была честной, без сюрпризов.»</p><b>Шерзод Т.</b><span>Chevrolet Tracker</span></div></div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#reviews" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+      <button class="carousel-control-next" type="button" data-bs-target="#reviews" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== КАТАЛОГ ===================== -->
+<section class="page" id="page-catalog">
+  <div class="page-head"><div class="container">
+    <span class="label-up">Каталог</span><h1>Автомобили в наличии и под заказ</h1>
+    <p class="text-secondary mb-0">Фильтруйте по марке, кузову, типу топлива и цене. Нажмите на модель — откроется конфигуратор с обзором 360°.</p>
+  </div></div>
+  <div class="container py-4">
+    <div class="brand-tabs" id="brandTabs"></div>
+    <div class="row g-4 mt-1">
+      <aside class="col-lg-3">
+        <div class="filter-box">
+          <div class="input-group search-box mb-3">
+            <span class="input-group-text"><i class="bi bi-search"></i></span>
+            <input type="search" class="form-control" id="fSearch" placeholder="Поиск: X5, Urus, Seal…">
+          </div>
+          <h6 class="f-title">Кузов</h6><div class="chips" id="fTypes"></div>
+          <h6 class="f-title">Топливо</h6><div class="chips" id="fFuels"></div>
+          <h6 class="f-title">Цена, $</h6>
+          <div class="d-flex gap-2 mb-2">
+            <input type="number" class="form-control form-control-sm" id="fMin" placeholder="от" min="0" step="1000">
+            <input type="number" class="form-control form-control-sm" id="fMax" placeholder="до" min="0" step="1000">
+          </div>
+          <div class="chips">
+            <button class="chip price-preset" data-min="" data-max="30000">до 30k</button>
+            <button class="chip price-preset" data-min="30000" data-max="60000">30–60k</button>
+            <button class="chip price-preset" data-min="60000" data-max="150000">60–150k</button>
+            <button class="chip price-preset" data-min="150000" data-max="">150k+</button>
+          </div>
+          <div class="form-check form-switch mt-3">
+            <input class="form-check-input" type="checkbox" id="fFav"><label class="form-check-label" for="fFav"><i class="bi bi-heart-fill text-danger"></i> Только избранное</label>
+          </div>
+          <button class="btn btn-glass w-100 mt-3 f-reset"><i class="bi bi-arrow-counterclockwise"></i> Сбросить фильтры</button>
+        </div>
+      </aside>
+      <div class="col-lg-9">
+        <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+          <span id="catCount" class="text-secondary"></span>
+          <select class="form-select form-select-sm w-auto" id="fSort">
+            <option value="popular">Сначала популярные</option>
+            <option value="priceAsc">Цена: по возрастанию</option>
+            <option value="priceDesc">Цена: по убыванию</option>
+            <option value="hp">Мощность</option>
+            <option value="acc">Разгон 0–100</option>
+            <option value="year">Новинки</option>
+          </select>
+        </div>
+        <div class="row g-4" id="carGrid"></div>
+        <div class="empty-state d-none" id="catEmpty"><i class="bi bi-search"></i><h5>Ничего не найдено</h5><p class="text-secondary">Измените условия поиска.</p><button class="btn btn-accent f-reset">Сбросить фильтры</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== СРАВНЕНИЕ ===================== -->
+<section class="page" id="page-compare">
+  <div class="page-head"><div class="container">
+    <span class="label-up">Сравнение</span><h1>Сравните до трёх автомобилей</h1>
+    <p class="text-secondary mb-0">Лучшие значения отмечены кубком <i class="bi bi-trophy-fill text-warning"></i>.</p>
+  </div></div>
+  <div class="container py-4" id="compareWrap"></div>
+</section>
+
+<!-- ===================== КРЕДИТ ===================== -->
+<section class="page" id="page-credit">
+  <div class="page-head"><div class="container">
+    <span class="label-up">Финансирование</span><h1>Кредитный калькулятор</h1>
+    <p class="text-secondary mb-0">Рассчитайте ежемесячный платёж и отправьте заявку — решение за 30 минут.</p>
+  </div></div>
+  <div class="container py-4">
+    <div class="row g-4">
+      <div class="col-lg-7">
+        <div class="panel reveal">
+          <label class="form-label">Автомобиль</label>
+          <select class="form-select mb-3" id="crCar"></select>
+          <label class="form-label">Цена автомобиля, $</label>
+          <input type="number" class="form-control mb-3" id="crPrice" min="0" step="100">
+          <label class="form-label d-flex justify-content-between">Первый взнос <span><b id="crDownVal">30%</b> · <span id="crDownSum"></span></span></label>
+          <input type="range" class="form-range mb-3" id="crDown" min="0" max="80" step="5" value="30">
+          <div class="row g-3">
+            <div class="col-6"><label class="form-label">Срок</label>
+              <select class="form-select" id="crTerm"><option value="12">12 мес.</option><option value="24">24 мес.</option><option value="36">36 мес.</option><option value="48">48 мес.</option><option value="60" selected>60 мес.</option><option value="72">72 мес.</option><option value="84">84 мес.</option></select></div>
+            <div class="col-6"><label class="form-label">Ставка, % годовых</label><input type="number" class="form-control" id="crRate" min="0" max="60" step="0.5"></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="panel credit-result reveal">
+          <div class="label-up">Ежемесячный платёж</div>
+          <div class="cr-monthly" id="crMonthly">—</div>
+          <div class="breakdown mt-3">
+            <div><span>Сумма кредита</span><b id="crLoan"></b></div>
+            <div><span>Переплата</span><b id="crOver"></b></div>
+            <div><span>Всего с взносом</span><b id="crTotal"></b></div>
+          </div>
+          <div class="cr-bar mt-3"><span class="p" id="crBarP"></span><span class="i" id="crBarI"></span></div>
+          <div class="d-flex justify-content-between small text-secondary mt-1"><span><i class="bi bi-square-fill text-info"></i> тело кредита</span><span><i class="bi bi-square-fill" style="color:#ff5a1f"></i> проценты</span></div>
+          <form id="crForm" class="mt-4" novalidate>
+            <div class="row g-2">
+              <div class="col-sm-6"><input class="form-control" id="crName" placeholder="Ваше имя" required minlength="2"><div class="invalid-feedback">Введите имя</div></div>
+              <div class="col-sm-6"><input class="form-control" type="tel" id="crPhone" placeholder="+998 __ ___-__-__" required><div class="invalid-feedback">Введите телефон</div></div>
+            </div>
+            <button class="btn btn-accent w-100 mt-3"><i class="bi bi-send"></i> Отправить заявку на кредит</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ТЕСТ-ДРАЙВ ===================== -->
+<section class="page" id="page-testdrive">
+  <div class="page-head"><div class="container">
+    <span class="label-up">Тест-драйв</span><h1>Запишитесь на тест-драйв</h1>
+    <p class="text-secondary mb-0">Бесплатно, 30–40 минут, с персональным консультантом.</p>
+  </div></div>
+  <div class="container py-4">
+    <input type="hidden" id="tdTime">
+    <div class="row g-4">
+      <div class="col-lg-7">
+        <form class="panel reveal" id="tdForm" novalidate>
+          <div class="row g-3">
+            <div class="col-12"><label class="form-label">Автомобиль</label><select class="form-select" id="tdCar" required></select></div>
+            <div class="col-md-6"><label class="form-label">Дата</label><input type="date" class="form-control" id="tdDate" required><div class="invalid-feedback">Выберите дату</div></div>
+            <div class="col-md-6"><label class="form-label">Салон</label><select class="form-select" id="tdBranch"></select></div>
+            <div class="col-12"><label class="form-label">Время</label><div class="slots" id="tdSlots"></div></div>
+            <div class="col-md-6"><label class="form-label">Имя</label><input class="form-control" id="tdName" required minlength="2" placeholder="Как к вам обращаться"><div class="invalid-feedback">Введите имя</div></div>
+            <div class="col-md-6"><label class="form-label">Телефон</label><input class="form-control" type="tel" id="tdPhone" required placeholder="+998 __ ___-__-__"><div class="invalid-feedback">Введите номер полностью</div></div>
+            <div class="col-12"><label class="form-label">Комментарий</label><textarea class="form-control" id="tdComment" rows="2" placeholder="Например: хочу сравнить с другой моделью"></textarea></div>
+            <div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="tdLic" required><label class="form-check-label" for="tdLic">У меня есть водительское удостоверение категории B</label><div class="invalid-feedback">Обязательное условие</div></div></div>
+          </div>
+          <button class="btn btn-accent btn-lg w-100 mt-4"><i class="bi bi-calendar-check"></i> Записаться</button>
+        </form>
+      </div>
+      <div class="col-lg-5"><div class="panel td-preview reveal" id="tdPreview"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TRADE-IN ===================== -->
+<section class="page" id="page-tradein">
+  <div class="page-head"><div class="container">
+    <span class="label-up">Trade-in</span><h1>Обменяйте свой автомобиль на новый</h1>
+    <p class="text-secondary mb-0">Предварительная онлайн-оценка за 1 минуту. Стоимость засчитаем как первый взнос.</p>
+  </div></div>
+  <div class="container py-4">
+    <form class="row g-4" id="tiForm" novalidate>
+      <div class="col-lg-7"><div class="panel reveal"><div class="row g-3">
+        <div class="col-md-6"><label class="form-label">Марка</label><input class="form-control" id="tiBrand" required placeholder="Chevrolet"><div class="invalid-feedback">Укажите марку</div></div>
+        <div class="col-md-6"><label class="form-label">Модель</label><input class="form-control" id="tiModel" required placeholder="Gentra"><div class="invalid-feedback">Укажите модель</div></div>
+        <div class="col-md-4"><label class="form-label">Год</label><select class="form-select" id="tiYear"></select></div>
+        <div class="col-md-4"><label class="form-label">Пробег, км</label><input type="number" class="form-control" id="tiMileage" value="80000" min="0" step="1000" required></div>
+        <div class="col-md-4"><label class="form-label">Класс</label><select class="form-select" id="tiClass"><option value="econ">Эконом</option><option value="mid" selected>Средний</option><option value="prem">Премиум</option><option value="lux">Люкс / спорт</option></select></div>
+        <div class="col-md-6"><label class="form-label">Состояние</label><select class="form-select" id="tiCond"><option value="1">Отличное</option><option value=".9" selected>Хорошее</option><option value=".78">Среднее</option><option value=".6">Требует ремонта</option></select></div>
+        <div class="col-md-6"><label class="form-label">Хочу приобрести</label><select class="form-select" id="tiTarget"></select></div>
+        <div class="col-md-6"><label class="form-label">Имя</label><input class="form-control" id="tiName" required minlength="2"><div class="invalid-feedback">Введите имя</div></div>
+        <div class="col-md-6"><label class="form-label">Телефон</label><input class="form-control" type="tel" id="tiPhone" required placeholder="+998 __ ___-__-__"><div class="invalid-feedback">Введите номер полностью</div></div>
+      </div></div></div>
+      <div class="col-lg-5"><div class="panel reveal">
+        <div class="ti-result" id="tiResult"></div>
+        <ul class="list-unstyled small text-secondary mt-3 mb-4">
+          <li><i class="bi bi-check2 text-success"></i> Осмотр и диагностика бесплатно</li>
+          <li><i class="bi bi-check2 text-success"></i> Оформление документов за 1 день</li>
+          <li><i class="bi bi-check2 text-success"></i> Выгода до 5% на новый автомобиль</li>
+        </ul>
+        <button class="btn btn-accent btn-lg w-100"><i class="bi bi-send"></i> Отправить на оценку</button>
+      </div></div>
+    </form>
+  </div>
+</section>
+
+<!-- ===================== СЕРВИС ===================== -->
+<section class="page" id="page-service">
+  <div class="page-head"><div class="container">
+    <span class="label-up">Сервис</span><h1>Сервисный центр AFS</h1>
+    <p class="text-secondary mb-0">Обслуживаем все марки из нашего каталога, включая электромобили.</p>
+  </div></div>
+  <div class="container py-4">
+    <div class="row g-4" id="serviceCards"></div>
+    <form class="panel mt-5 reveal" id="svForm" novalidate>
+      <h4 class="mb-3"><i class="bi bi-calendar2-plus text-accent"></i> Онлайн-запись в сервис</h4>
+      <div class="row g-3">
+        <div class="col-md-4"><label class="form-label">Услуга</label><select class="form-select" id="svService"></select></div>
+        <div class="col-md-4"><label class="form-label">Автомобиль</label><input class="form-control" id="svCar" required placeholder="Марка, модель, год"><div class="invalid-feedback">Укажите автомобиль</div></div>
+        <div class="col-md-4"><label class="form-label">Дата</label><input type="date" class="form-control" id="svDate" required></div>
+        <div class="col-md-6"><label class="form-label">Имя</label><input class="form-control" id="svName" required minlength="2"><div class="invalid-feedback">Введите имя</div></div>
+        <div class="col-md-6"><label class="form-label">Телефон</label><input class="form-control" type="tel" id="svPhone" required placeholder="+998 __ ___-__-__"><div class="invalid-feedback">Введите номер полностью</div></div>
+      </div>
+      <button class="btn btn-accent mt-3"><i class="bi bi-check2-circle"></i> Записаться</button>
+    </form>
+  </div>
+</section>
+
+<!-- ===================== О НАС ===================== -->
+<section class="page" id="page-about">
+  <div class="page-head"><div class="container">
+    <span class="label-up">О компании</span><h1>AFS MOTORS — с 2015 года</h1>
+    <p class="text-secondary mb-0">Мультибрендовый автосалон: продажа, кредит, Trade-in и сервис в одном месте.</p>
+  </div></div>
+  <div class="container py-4">
+    <div class="row g-4 text-center">
+      <div class="col-6 col-md-3 reveal"><div class="stat-box big"><b class="counter" data-to="11">0</b><span>лет на рынке</span></div></div>
+      <div class="col-6 col-md-3 reveal" style="--d:80ms"><div class="stat-box big"><b class="counter" data-to="12500" data-suffix="+">0</b><span>довольных клиентов</span></div></div>
+      <div class="col-6 col-md-3 reveal" style="--d:160ms"><div class="stat-box big"><b class="counter" data-to="4">0</b><span>салона в Узбекистане</span></div></div>
+      <div class="col-6 col-md-3 reveal" style="--d:240ms"><div class="stat-box big"><b class="counter" data-to="160">0</b><span>сотрудников</span></div></div>
+    </div>
+    <div class="row g-5 mt-3">
+      <div class="col-lg-6 reveal">
+        <h3>Наша история</h3>
+        <div class="timeline">
+          <div><b>2015</b><p>Открытие первого салона Chevrolet в Ташкенте.</p></div>
+          <div><b>2018</b><p>Премиальное направление: Mercedes-Benz и BMW.</p></div>
+          <div><b>2021</b><p>Запуск сервисного центра и программы Trade-in.</p></div>
+          <div><b>2023</b><p>Электромобили: Tesla, BYD, ZEEKR, Li Auto.</p></div>
+          <div><b>2025</b><p>Lamborghini и Porsche, филиалы в Самарканде и Бухаре.</p></div>
+          <div><b>2026</b><p>Онлайн-шоурум с 3D-обзором и ИИ-консультантом.</p></div>
+        </div>
+      </div>
+      <div class="col-lg-6 reveal">
+        <h3>Команда</h3>
+        <div class="row g-3">
+          <div class="col-6"><div class="team"><div class="ava">АФ</div><b>Алишер Ф.</b><span>Основатель</span></div></div>
+          <div class="col-6"><div class="team"><div class="ava">СК</div><b>Сабина К.</b><span>Директор по продажам</span></div></div>
+          <div class="col-6"><div class="team"><div class="ava">ДМ</div><b>Дильшод М.</b><span>Руководитель сервиса</span></div></div>
+          <div class="col-6"><div class="team"><div class="ava">НР</div><b>Нигора Р.</b><span>Кредитный отдел</span></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== КОНТАКТЫ ===================== -->
+<section class="page" id="page-contacts">
+  <div class="page-head"><div class="container">
+    <span class="label-up">Контакты</span><h1>Приезжайте в гости</h1>
+  </div></div>
+  <div class="container py-4">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <div class="panel reveal">
+          <div class="contact-line"><i class="bi bi-geo-alt-fill"></i><div><b>Адрес</b><span>г. Ташкент (демо-адрес учебного проекта)</span></div></div>
+          <div class="contact-line"><i class="bi bi-telephone-fill"></i><div><b>Телефон</b><span>+998 00 000-00-00 (демо)</span></div></div>
+          <div class="contact-line"><i class="bi bi-envelope-fill"></i><div><b>E-mail</b><span>demo@afs-motors.example</span></div></div>
+          <div class="contact-line"><i class="bi bi-clock-fill"></i><div><b>Время работы</b><span>Пн–Сб 9:00–20:00, Вс 10:00–18:00</span></div></div>
+          <div class="d-flex gap-2 mt-3 socials"><a href="#" aria-label="Telegram"><i class="bi bi-telegram"></i></a><a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a><a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a></div>
+        </div>
+        <form class="panel mt-4 reveal" id="ctForm" novalidate>
+          <h5 class="mb-2">Напишите нам</h5>
+          <div class="demo-note mb-3"><i class="bi bi-info-circle"></i> Учебный проект: сообщения никуда не отправляются, а сохраняются у вас в браузере.</div>
+          <div class="row g-2">
+            <div class="col-sm-6"><input class="form-control" id="ctName" placeholder="Имя" required minlength="2"><div class="invalid-feedback">Введите имя</div></div>
+            <div class="col-sm-6"><input class="form-control" type="tel" id="ctPhone" placeholder="+998 __ ___-__-__" required><div class="invalid-feedback">Введите телефон</div></div>
+            <div class="col-sm-6"><input class="form-control" type="email" id="ctEmail" placeholder="E-mail (необязательно)"><div class="invalid-feedback">Неверный e-mail</div></div>
+            <div class="col-sm-6"><select class="form-select" id="ctTopic"><option>Покупка автомобиля</option><option>Кредит</option><option>Сервис</option><option>Другое</option></select></div>
+            <div class="col-12"><textarea class="form-control" id="ctMsg" rows="3" placeholder="Ваш вопрос" required minlength="5"></textarea><div class="invalid-feedback">Напишите сообщение</div></div>
+          </div>
+          <button class="btn btn-accent w-100 mt-3"><i class="bi bi-send"></i> Отправить</button>
+        </form>
+      </div>
+      <div class="col-lg-7 reveal">
+        <div class="map-wrap">
+          <iframe title="Карта" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=69.255%2C41.335%2C69.305%2C41.37&amp;layer=mapnik&amp;marker=41.352%2C69.284"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== МОИ ЗАКАЗЫ ===================== -->
+<section class="page" id="page-orders">
+  <div class="page-head"><div class="container">
+    <span class="label-up">Личный кабинет</span><h1>Мои заказы и заявки</h1>
+    <p class="text-secondary mb-0">Брони, тест-драйвы, заявки на кредит, Trade-in и сервис. Всё сохраняется в браузере и в файлах.</p>
+  </div></div>
+  <div class="container py-4">
+    <div class="panel file-panel reveal">
+      <div class="row g-3 align-items-center">
+        <div class="col-lg-6">
+          <h5 class="mb-1"><i class="bi bi-hdd text-accent"></i> Сохранение в файл</h5>
+          <div class="small text-secondary" id="fileStatus"></div>
+          <div class="form-check form-switch mt-2">
+            <input class="form-check-input" type="checkbox" id="autoDl"><label class="form-check-label small" for="autoDl">Скачивать JSON-файл при каждом заказе (если файл не подключён)</label>
+          </div>
+        </div>
+        <div class="col-lg-6 d-flex flex-wrap gap-2 justify-content-lg-end">
+          <button class="btn btn-sm btn-accent" id="btnConnectFile"><i class="bi bi-link-45deg"></i> Создать файл заказов</button>
+          <button class="btn btn-sm btn-glass" id="btnOpenFile"><i class="bi bi-folder2-open"></i> Открыть файл</button>
+          <button class="btn btn-sm btn-glass" id="btnExportJSON"><i class="bi bi-filetype-json"></i> JSON</button>
+          <button class="btn btn-sm btn-glass" id="btnExportCSV"><i class="bi bi-filetype-csv"></i> CSV (Excel)</button>
+          <button class="btn btn-sm btn-glass" id="btnExportTXT"><i class="bi bi-filetype-txt"></i> TXT</button>
+          <label class="btn btn-sm btn-glass mb-0"><i class="bi bi-upload"></i> Импорт<input type="file" id="importFile" accept=".json,application/json" hidden></label>
+          <button class="btn btn-sm btn-glass text-danger" id="btnClearAll"><i class="bi bi-trash"></i></button>
+        </div>
+      </div>
+    </div>
+    <div class="row g-3 mt-2" id="ordStats"></div>
+    <div class="brand-tabs mt-3" id="ordersFilter"></div>
+    <div id="ordersList" class="mt-3"></div>
+  </div>
+</section>
+</main>
+
+<!-- ===================== ФУТЕР ===================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <a class="logo" href="#home" data-page="home"><span class="logo-mark">AFS</span><span class="logo-text">MOTORS</span></a>
+        <p class="text-secondary small mt-3">Мультибрендовый автосалон. Новые автомобили, кредит, Trade-in, сервис.</p>
+      </div>
+      <div class="col-6 col-lg-2"><h6>Компания</h6><a href="#about" data-page="about">О нас</a><a href="#service" data-page="service">Сервис</a><a href="#contacts" data-page="contacts">Контакты</a></div>
+      <div class="col-6 col-lg-2"><h6>Покупка</h6><a href="#catalog" data-page="catalog">Каталог</a><a href="#credit" data-page="credit">Кредит</a><a href="#tradein" data-page="tradein">Trade-in</a><a href="#testdrive" data-page="testdrive">Тест-драйв</a></div>
+      <div class="col-lg-4"><h6>Кузов</h6>
+        <div class="d-flex flex-wrap gap-2">
+          <a class="chip" href="#catalog" data-page="catalog" data-type="suv">Кроссоверы</a>
+          <a class="chip" href="#catalog" data-page="catalog" data-type="sedan">Седаны</a>
+          <a class="chip" href="#catalog" data-page="catalog" data-type="coupe">Суперкары</a>
+          <a class="chip" href="#catalog" data-page="catalog" data-fuel="electric">Электромобили</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">© <span id="year"></span> AFS MOTORS · Учебный проект · Цены ориентировочные · Фото автомобилей: Wikipedia / Wikimedia Commons (лицензии CC)</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Наверх"><i class="bi bi-arrow-up"></i></button>
+
+<!-- ===================== МОДАЛЬНОЕ ОКНО МОДЕЛИ ===================== -->
+<div class="modal fade" id="carModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-fullscreen-lg-down modal-dialog-scrollable">
+    <div class="modal-content car-modal">
+      <div class="modal-header">
+        <h4 class="modal-title" id="carModalTitle"></h4>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+      </div>
+      <div class="modal-body" id="carModalBody"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== БРОНИРОВАНИЕ ===================== -->
+<div class="modal fade" id="bookingModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-scrollable">
+    <div class="modal-content car-modal">
+      <div class="modal-header">
+        <h4 class="modal-title"><i class="bi bi-bookmark-star text-accent"></i> Бронирование автомобиля</h4>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+      </div>
+      <div class="modal-body">
+        <div class="row g-4">
+          <div class="col-md-5"><div class="bk-summary" id="bkSummary"></div></div>
+          <div class="col-md-7">
+            <div class="demo-note"><i class="bi bi-info-circle"></i> Учебный проект: заявка не отправляется в реальный автосалон — данные сохраняются только у вас в браузере и в файле.</div>
+            <form id="bookingForm" novalidate>
+              <div class="row g-3">
+                <div class="col-12"><label class="form-label">ФИО</label><input class="form-control" id="bkName" required minlength="3" placeholder="Иванов Иван"><div class="invalid-feedback">Введите ФИО</div></div>
+                <div class="col-sm-6"><label class="form-label">Телефон</label><input class="form-control" type="tel" id="bkPhone" required placeholder="+998 __ ___-__-__"><div class="invalid-feedback">Введите номер полностью</div></div>
+                <div class="col-sm-6"><label class="form-label">E-mail</label><input class="form-control" type="email" id="bkEmail" placeholder="mail@example.com"><div class="invalid-feedback">Неверный e-mail</div></div>
+                <div class="col-sm-6"><label class="form-label">Салон выдачи</label><select class="form-select" id="bkBranch"></select></div>
+                <div class="col-sm-6"><label class="form-label">Дата визита</label><input type="date" class="form-control" id="bkDate" required></div>
+                <div class="col-12"><label class="form-label">Способ оплаты</label>
+                  <select class="form-select" id="bkPayment"><option>Наличные / перевод</option><option>Кредит</option><option>Рассрочка</option><option>Лизинг (юрлица)</option><option>Trade-in + доплата</option></select></div>
+                <div class="col-12"><label class="form-label">Комментарий</label><textarea class="form-control" id="bkComment" rows="2"></textarea></div>
+                <div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="bkAgree" required><label class="form-check-label small" for="bkAgree">Согласен(на) на обработку персональных данных</label><div class="invalid-feedback">Необходимо согласие</div></div></div>
+              </div>
+              <div class="d-flex gap-2 mt-4">
+                <button type="button" class="btn btn-glass" id="bkBack"><i class="bi bi-arrow-left"></i> Назад</button>
+                <button type="submit" class="btn btn-accent flex-fill"><i class="bi bi-check2-circle"></i> Подтвердить бронь</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== УСПЕХ ===================== -->
+<div class="modal fade" id="successModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content car-modal text-center p-4">
+      <div class="success-ico"><i class="bi bi-check-lg"></i></div>
+      <h3 id="scTitle" class="mt-3">Готово!</h3>
+      <p class="mb-1" id="scText"></p>
+      <p class="mb-2">Номер: <b class="text-accent" id="scId"></b></p>
+      <p class="small text-secondary" id="scWhere"></p>
+      <div class="d-flex gap-2 justify-content-center flex-wrap mt-2">
+        <button class="btn btn-glass btn-sm" id="scTxt"><i class="bi bi-file-earmark-text"></i> Чек TXT</button>
+        <button class="btn btn-glass btn-sm" id="scJson"><i class="bi bi-filetype-json"></i> JSON</button>
+        <a href="#orders" class="btn btn-accent btn-sm" data-page="orders"><i class="bi bi-receipt"></i> Мои заказы</a>
+      </div>
+    </div>
+  </div>
+</div>
+<canvas id="confetti"></canvas>
+
+<!-- ===================== ИИ-ЧАТ ===================== -->
+<button class="chat-btn" id="chatBtn" aria-label="Чат с консультантом"><i class="bi bi-chat-dots-fill"></i><span class="chat-badge d-none" id="chatBadge">1</span></button>
+<div class="chat-box" id="chatBox">
+  <div class="chat-head">
+    <div class="chat-ava"><i class="bi bi-robot"></i></div>
+    <div class="flex-grow-1"><b>AFS Assistant</b><small><i class="online"></i> ИИ-консультант · онлайн</small></div>
+    <button class="btn-close btn-close-white" id="chatClose" aria-label="Закрыть"></button>
+  </div>
+  <div class="chat-msgs" id="chatMsgs"></div>
+  <form class="chat-form" id="chatForm">
+    <input id="chatInput" autocomplete="off" placeholder="Например: кроссовер до $40 000">
+    <button aria-label="Отправить"><i class="bi bi-send-fill"></i></button>
+  </form>
+</div>
+
+<div class="toast-container position-fixed top-0 end-0 p-3" id="toastBox"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/car3d.js"></script>
+<script src="js/photos.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/chat.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

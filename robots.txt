@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://afsliquidity.github.io/afs-motors/sitemap.xml
